@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[dependencies.dynamiterod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.dynamiterod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[mods]]
+modId="dynamiterod"
+version="1.0.0"
+displayName="Dynamite Rod"
+description='''
+A fishing rod that summons a ring of TNT falling from the sky.
+Cannot be crafted — obtain only via /give command.
+'''
